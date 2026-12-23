@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Totaly te ayuda a controlar el presupuesto mientras compras. Sigue el desarrollo y recibe novedades.">
+  <title>Totaly — Tu compra bajo control</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./newsletter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">Totaly</a>
+      <nav aria-label="Navegación principal">
+        <a href="#avances">Avances</a>
+        <a href="#registro">Suscribirme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">Una idea en desarrollo</p>
+          <h1>Sabe cuánto llevas antes de llegar a la caja</h1>
+          <p class="lead">Totaly es una idea para controlar el presupuesto del supermercado sumando los precios de tu compra.</p>
+          <a class="button" href="#registro">Recibir novedades</a>
+          <p class="note">Sigue el proyecto desde sus primeros pasos.</p>
+        </div>
+        <aside class="cart" aria-label="Ejemplo de carrito">
+          <p class="cart-label">Mi carrito · Ejemplo</p>
+          <p class="cart-total">42,30 €</p>
+          <p class="note">de 60,00 € de presupuesto</p>
+          <div class="progress" aria-label="71 % del presupuesto utilizado"><span></span></div>
+          <div class="cart-row"><span>Yogures ×3</span><strong>4,50 €</strong></div>
+          <div class="cart-row"><span>Manzanas 2 kg</span><strong>4,80 €</strong></div>
+          <div class="cart-row"><span>Café 3×2</span><strong>7,00 €</strong></div>
+          <p class="note">Vista ilustrativa del producto</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section tinted">
+      <div class="container">
+        <h2>¿Qué quiero resolver?</h2>
+        <p>En el supermercado es fácil perder la cuenta y descubrir el total demasiado tarde.</p>
+        <div class="cards">
+          <article><h3>Presupuesto</h3><p>Fija cuánto quieres gastar antes de empezar.</p></article>
+          <article><h3>Precios</h3><p>La idea es fotografiar la etiqueta o introducir el precio a mano.</p></article>
+          <article><h3>Total</h3><p>Consulta cuánto llevas y cuánto te queda mientras compras.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="avances">
+      <div class="container">
+        <h2>Diario del proyecto</h2>
+        <p>Iré documentando aquí las decisiones, pruebas y avances de Totaly.</p>
+        <article class="entry">
+          <p class="eyebrow">Inicio del proyecto</p>
+          <h3>La idea de Totaly</h3>
+          <p>Quiero explorar una forma sencilla de saber cuánto llevas gastado antes de llegar a la caja. En este diario compartiré cómo avanza la idea.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="signup" id="registro">
+      <div class="signup-inner">
+        <h2>Recibe las novedades</h2>
+        <p>Te enviaré avances de Totaly y noticias sobre su lanzamiento por correo.</p>
+        <form id="newsletter-form" method="post">
+          <label for="email">Tu correo electrónico</label>
+          <input id="email" name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+          <input type="hidden" name="embed" value="1">
+          <label class="consent"><input type="checkbox" required> <span>Quiero recibir la newsletter de Totaly.</span></label>
+          <button class="button" type="submit" disabled>Suscribirme</button>
+          <p class="form-note" id="form-note">El registro estará disponible próximamente.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Totaly · Proyecto en desarrollo</div>
+  </footer>
+</body>
+</html>
