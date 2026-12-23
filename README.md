@@ -30,3 +30,4 @@ Sube estos archivos a un repositorio. En Settings → Pages, selecciona Deploy f
 
 Si recogiste correos con la versión Node.js, conserva el archivo `data/signups.jsonl` de la copia anterior. Revisa el consentimiento antes de importar contactos a la newsletter.
 # Totaly
+# Totaly
