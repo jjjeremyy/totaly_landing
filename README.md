@@ -1,33 +1,28 @@
-# Totaly
+# Totaly — Landing Page
 
-Landing estática para presentar la idea, documentar avances y captar suscriptores.
+Landing page oficial de Totaly, una aplicación móvil diseñada para ayudar a los usuarios a controlar su presupuesto mientras compran en el supermercado.
 
-## Archivos
+La web presenta la idea del proyecto, muestra sus principales funcionalidades, documenta su evolución y permite a los visitantes suscribirse a la newsletter para recibir novedades.
 
-- `index.html` contiene el texto, las secciones y el formulario. Edita el diario aquí.
-- `styles.css` define colores, distribución y adaptación a móviles.
-- `newsletter.js` configura la conexión con Buttondown.
-- `README.md` explica el proyecto.
+## Funcionalidades
 
-## Vista previa
+- Presentación de la idea de Totaly.
+- Vista ilustrativa del carrito de compra.
+- Diario de avances del proyecto.
+- Formulario de suscripción conectado a Buttondown.
+- Diseño responsive para móviles y ordenadores.
 
-Abre `index.html` con el navegador. No necesitas instalar Node.js.
+## Tecnologías
 
-## Activar la newsletter
+- HTML5
+- CSS3
+- JavaScript
+- Buttondown
+- GitHub Pages
 
-1. Crea una newsletter en Buttondown y configura su remitente.
-2. En `newsletter.js`, sustituye la cadena vacía de `BUTTONDOWN_USERNAME` por tu nombre de usuario.
-3. Prueba el formulario con tu propio correo y comprueba la confirmación en Buttondown.
-4. Redacta y envía tus novedades desde el panel de Buttondown. Revisa las condiciones y precios del servicio.
+## Estructura del proyecto
 
-Mientras no se configure, el botón de suscripción queda desactivado. La lista se guarda en Buttondown. Revisa la información de privacidad aplicable antes de publicar.
-
-## Publicar en GitHub Pages
-
-Sube estos archivos a un repositorio. En Settings → Pages, selecciona Deploy from a branch, la rama principal y / (root). GitHub publicará la página. Las rutas relativas permiten usarla bajo el nombre del repositorio.
-
-## Registros anteriores
-
-Si recogiste correos con la versión Node.js, conserva el archivo `data/signups.jsonl` de la copia anterior. Revisa el consentimiento antes de importar contactos a la newsletter.
-# Totaly
-# Totaly
+- `index.html` — Contenido y estructura de la landing.
+- `styles.css` — Diseño visual y adaptación a diferentes pantallas.
+- `newsletter.js` — Configuración del formulario de suscripción.
+- `README.md` — Documentación del proyecto.
