@@ -4,6 +4,9 @@ Landing page oficial de Totaly, una aplicación móvil diseñada para ayudar a l
 
 La web presenta la idea del proyecto, muestra sus principales funcionalidades, documenta su evolución y permite a los visitantes suscribirse a la newsletter para recibir novedades.
 
+## Enlace a la web
+https://jjjeremyy.github.io/Totaly/ 
+
 ## Funcionalidades
 
 - Presentación de la idea de Totaly.
