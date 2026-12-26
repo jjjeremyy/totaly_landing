@@ -10,13 +10,16 @@
 <meta property="og:title" content="Tu compra bajo control. Antes de llegar a caja.">
 <meta property="og:description" content="Únete a la lista de acceso anticipado de Totaly.">
 <link rel="stylesheet" href="./styles.css">
+<link rel="icon" type="image/png" href="./logo-light.png">
+<script>document.documentElement.classList.add('loading'); window.addEventListener('load', () => { setTimeout(() => document.documentElement.classList.remove('loading'), 450); }); setTimeout(() => document.documentElement.classList.remove('loading'), 2500);</script>
 
 </head>
 <body>
-<header><div class="wrap head"><a class="brand" href="#inicio">Totaly</a><nav aria-label="Principal"><a href="#como">Cómo funciona</a><a href="#faq">Preguntas</a></nav><a class="button" href="#registro">Acceso anticipado</a></div></header>
+<div class="loader" aria-hidden="true"><img src="./logo-dark.png" alt=""><span>Totaly</span></div>
+<header><div class="wrap head"><a class="brand" href="#inicio" aria-label="Totaly, inicio"><img src="./logo-light.png" alt="">Totaly</a><nav aria-label="Principal"><a href="#como">Cómo funciona</a><a href="#faq">Preguntas</a></nav><a class="button" href="#registro">Acceso anticipado</a></div></header>
 <main>
 <section id="inicio" class="wrap hero">
-<div class="intro"><p class="pill">Preparando el lanzamiento</p><h1>Tu compra bajo control. Antes de llegar a caja.</h1><p class="lead">Fotografía la etiqueta o escribe el precio. Totaly suma tu compra y te muestra cuánto te queda.</p><a class="button" href="#registro">Quiero acceso anticipado</a><p class="small">Sin spam. Te das de baja cuando quieras.</p></div>
+<div class="intro"><p class="pill"><img src="./logo-light.png" alt="">Preparando el lanzamiento</p><h1>Tu compra bajo control. Antes de llegar a caja.</h1><p class="lead">Fotografía la etiqueta o escribe el precio. Totaly suma tu compra y te muestra cuánto te queda.</p><a class="button" href="#registro">Quiero acceso anticipado</a><p class="small">Sin spam. Te das de baja cuando quieras.</p></div>
 <div class="stage" role="img" aria-label="Ejemplo ilustrativo: 42,30 € gastados de 60 €, quedan 17,70 €"><div class="phone" ><p class="small">Mi carrito</p><p class="total"><span data-total>42,30</span> €</p><p class="small">de 60,00 € de presupuesto</p><div class="bar" aria-hidden="true"><i style="--p:70.5%"></i></div><p class="left" data-left>Te quedan 17,70 €</p><ul><li><span>Yogures<small>3 × 1,50 €</small></span><b>4,50 €</b></li><li><span>Manzanas<small>2 kg × 2,40 €</small></span><b>4,80 €</b></li><li><span>Café<small>Oferta 3×2 · 3,50 €</small></span><b>7,00 €</b></li></ul></div><p class="chip c1">Yogures ×3 <b>4,50 €</b></p><p class="chip c2">Manzanas 2 kg <b>4,80 €</b></p></div>
 </section>
 <section class="tint"><div class="wrap"><h2>¿Alguna vez has llegado a caja sin saber cuánto vas a pagar?</h2>
@@ -39,7 +42,7 @@
 <section id="faq" class="wrap faq"><h2>Preguntas frecuentes</h2><details name="faq"><summary>¿Qué es Totaly?</summary><p>Una app móvil en desarrollo para saber cuánto llevas gastado mientras haces la compra.</p></details><details name="faq"><summary>¿Cómo funciona el registro mediante fotografías?</summary><p>Fotografías la etiqueta, la app intentará leer el nombre y el precio, y tú los revisas antes de añadir el producto. Si la lectura falla, podrás escribirlos.</p></details><details name="faq"><summary>¿Es gratuita la aplicación?</summary><p>Está prevista una versión gratuita y funciones Premium de pago. Los precios aún no están decididos.</p></details><details name="faq"><summary>¿Cuándo estará disponible?</summary><p>Todavía no hay fecha. La lista de acceso anticipado recibirá las novedades.</p></details><details name="faq"><summary>¿Qué ocurre con mi correo electrónico?</summary><p>Lo gestiona Buttondown, el servicio de envío de la newsletter. Se usa para enviarte novedades de Totaly y puedes darte de baja desde cualquier correo.</p></details></section>
 <section class="tint final"><div class="wrap"><h2>La próxima compra puede ser diferente.</h2><p>Empieza a comprar con más control. Sé de los primeros en descubrir Totaly.</p><a class="button" href="#registro">Quiero acceso anticipado</a></div></section>
 </main>
-<footer><div class="wrap head"><span class="brand">Totaly</span><span>Proyecto en desarrollo</span></div></footer>
+<footer><div class="wrap head"><a class="brand" href="#inicio"><img src="./logo-light.png" alt="">Totaly</a><span>Proyecto en desarrollo</span></div></footer>
 <script src="./newsletter.js" defer></script>
 <script src="./main.js" defer></script>
 </body>
